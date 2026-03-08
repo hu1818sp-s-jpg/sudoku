@@ -1,0 +1,21 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "java.project.sourcePaths": [
+            "src",
+            "test",
+            "gui"
+        ],
+        "java.project.referencedLibraries": [
+            "lib/**/*.jar"
+        ],
+        "files.watcherExclude": {
+            "**/target": true
+        },
+        "java.debug.settings.onBuildFailureProceed": true
+    }
+}
